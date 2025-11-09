@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* Custom base styles */
+body {
+  background-color: #071526;
+  color: #e5e7eb;
+}
